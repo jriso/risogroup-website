@@ -12,23 +12,8 @@ X-WR-CALDESC:Webinars\, livestreams and meetups from the companies building
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:eca9746b861cee7c8947@risogroup.co
-DTSTAMP:20261130T061510Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:PostHog: PostHog Community Demo Day (virtual)
-DESCRIPTION:PostHog — Online. See what fellow builders are working on\, t
- ry out some products\, get inspired. Full of demos this time\, but if you'
- ve got something to pitch\, stick around and we'll do it again. https://po
- sthog.com/events/273\n\nNo start time published — check the link.
-LOCATION:Online
-URL:https://posthog.com/events/273
-CATEGORIES:PostHog
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:0328e24203bf0c8b6f37@risogroup.co
-DTSTAMP:20261130T061510Z
+DTSTAMP:20261201T061539Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Databricks: Building Modern Apps with Lakebase
@@ -47,7 +32,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:785622fd882287fc4c33@risogroup.co
-DTSTAMP:20261130T061510Z
+DTSTAMP:20261201T061539Z
 DTSTART:20261202T180000Z
 DTEND:20261202T190000Z
 SUMMARY:MotherDuck: Self Healing Data Pipelines
@@ -64,7 +49,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f6cb1283251d56163c8e@risogroup.co
-DTSTAMP:20261130T061510Z
+DTSTAMP:20261201T061539Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Databricks: Building Applications with Lakebase
@@ -84,7 +69,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1524dbed8e562205b354@risogroup.co
-DTSTAMP:20261130T061510Z
+DTSTAMP:20261201T061539Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Databricks: Deliberate AI Decisions
@@ -104,7 +89,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b2270628728c71a7828f@risogroup.co
-DTSTAMP:20261130T061510Z
+DTSTAMP:20261201T061539Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Databricks: Data and AI with Azure Databricks
@@ -122,7 +107,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:44794a345347c6ced4e6@risogroup.co
-DTSTAMP:20261130T061510Z
+DTSTAMP:20261201T061539Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Hex: 4.0 Live Tour
@@ -135,7 +120,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2f33cb7aa06b15cfea4b@risogroup.co
-DTSTAMP:20261130T061510Z
+DTSTAMP:20261201T061539Z
 DTSTART:20261208T170000Z
 DTEND:20261208T180000Z
 SUMMARY:Metabase: Tour of Metabase: building dashboards with (or without) A
@@ -152,7 +137,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b1e8cd804ca47ded0a15@risogroup.co
-DTSTAMP:20261130T061510Z
+DTSTAMP:20261201T061539Z
 DTSTART:20261208T180000Z
 DTEND:20261208T190000Z
 SUMMARY:MotherDuck: 4 Levels of Analytics Agents: From a Local Skill to You
@@ -171,7 +156,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0d4ee7587dcff52877d5@risogroup.co
-DTSTAMP:20261130T061510Z
+DTSTAMP:20261201T061539Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Snowflake: SPN PULSE
@@ -185,7 +170,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:74b575abffe95b737c61@risogroup.co
-DTSTAMP:20261130T061510Z
+DTSTAMP:20261201T061539Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Databricks: How Databricks Ships AI into Production
@@ -201,22 +186,8 @@ CATEGORIES:Databricks
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:2e240647b7e53116a945@risogroup.co
-DTSTAMP:20261130T061510Z
-DTSTART:20261209T150000Z
-DTEND:20261209T160000Z
-SUMMARY:Snowflake: Snowflake in Practice: Advance Data Engineering
-DESCRIPTION:Snowflake — Online. https://www.snowflake.com/webinars/snowfl
- ake-in-practice-20261209-20261209/\n\nEnd time is an assumed 1 hour.
-LOCATION:Online
-URL:https://www.snowflake.com/webinars/snowflake-in-practice-20261209-20261
- 209/
-CATEGORIES:Snowflake
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:4cc29565fe4986f3426c@risogroup.co
-DTSTAMP:20261130T061510Z
+DTSTAMP:20261201T061539Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Databricks: Unity Gateway Workshop
@@ -234,7 +205,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:01dde09ac60f1f4a364c@risogroup.co
-DTSTAMP:20261130T061510Z
+DTSTAMP:20261201T061539Z
 DTSTART:20261210T170000Z
 DTEND:20261210T180000Z
 SUMMARY:Mixpanel: 20% More Quotes: Inside Jewelers Mutual's Funnel Fix
@@ -254,7 +225,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2b45bf5883ec2965d35d@risogroup.co
-DTSTAMP:20261130T061510Z
+DTSTAMP:20261201T061539Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Snowflake: SPN Partner Enablement Series - APJ
@@ -268,7 +239,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a5c7d795751dbcb05f13@risogroup.co
-DTSTAMP:20261130T061510Z
+DTSTAMP:20261201T061539Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Databricks: Orquestração de Agentes em Escala
@@ -283,7 +254,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:22a2ee7426eedcbc3c60@risogroup.co
-DTSTAMP:20261130T061510Z
+DTSTAMP:20261201T061539Z
 DTSTART:20261215T170000Z
 DTEND:20261215T180000Z
 SUMMARY:Metabase: Beyond dashboards: build internal tools with data apps
@@ -297,8 +268,23 @@ CATEGORIES:Metabase
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:2e240647b7e53116a945@risogroup.co
+DTSTAMP:20261201T061539Z
+DTSTART:20261216T150000Z
+DTEND:20261216T160000Z
+SUMMARY:Snowflake: Snowflake in Practice: Advances Data Engineering
+DESCRIPTION:Snowflake — Online. This session dives deeper into how Snowfl
+ ake brings advanced data engineering together in one governed platform. ht
+ tps://www.snowflake.com/webinars/snowflake-in-practice-20261216/\n\nEnd ti
+ me is an assumed 1 hour.
+LOCATION:Online
+URL:https://www.snowflake.com/webinars/snowflake-in-practice-20261216/
+CATEGORIES:Snowflake
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:12ec3d1f3ff5f02b4b6c@risogroup.co
-DTSTAMP:20261130T061510Z
+DTSTAMP:20261201T061539Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Databricks: Data + AI World Tour Virtual EMEA
@@ -313,8 +299,29 @@ CATEGORIES:Databricks
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:45a1a6e84972ce0f360c@risogroup.co
+DTSTAMP:20261201T061539Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Databricks: Build Your Lakehouse: Analytics and AI
+DESCRIPTION:Databricks — Online. Join us for a live\, interactive\, hands
+ -on workshop where you will learn how a modern lakehouse architecture unif
+ ies data\, analytics\, and AI on one open\, governed platform\, helping or
+ ganizations simplify analytics\, reduce data movement\, lower costs\, and 
+ enable AI-powered BI with fresh\, real-time data. https://www.databricks.c
+ om/resources/webinar/build-your-lakehouse-unified-analytics-and-ai-jan?sci
+ d=701Vp000016Q0jcIAC&utm_medium=website&utm_source=databricks\n\nNo start 
+ time published — check the link.
+LOCATION:Online
+URL:https://www.databricks.com/resources/webinar/build-your-lakehouse-unifi
+ ed-analytics-and-ai-jan?scid=701Vp000016Q0jcIAC&utm_medium=website&utm_sou
+ rce=databricks
+CATEGORIES:Databricks
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:5d804b49d210a10b5f00@risogroup.co
-DTSTAMP:20261130T061510Z
+DTSTAMP:20261201T061539Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Databricks: Data + AI World Tour Virtual AMER
@@ -332,7 +339,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:77529ccb3a40f9632c29@risogroup.co
-DTSTAMP:20261130T061510Z
+DTSTAMP:20261201T061539Z
 DTSTART:20270127T160000Z
 DTEND:20270127T170000Z
 SUMMARY:Snowflake: Financial Services Masterclass
