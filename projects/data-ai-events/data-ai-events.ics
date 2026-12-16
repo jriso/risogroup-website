@@ -12,51 +12,8 @@ X-WR-CALDESC:Webinars\, livestreams and meetups from the companies building
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:bc210a3a1b6a0f21036c@risogroup.co
-DTSTAMP:20261215T061543Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:ClickHouse: ClickHouse Managed Postgres
-DESCRIPTION:ClickHouse — Online. https://clickhouse.com/company/events/20
- 2612-APJ-EMEA-ClickHouse-Managed-Postrgres\n\nNo start time published — 
- check the link.
-LOCATION:Online
-URL:https://clickhouse.com/company/events/202612-APJ-EMEA-ClickHouse-Manage
- d-Postrgres
-CATEGORIES:ClickHouse
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:44794a345347c6ced4e6@risogroup.co
-DTSTAMP:20261215T061543Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Hex: 4.0 Live Tour
-DESCRIPTION:Hex — Online. https://app.sequel.io/hex/4-oh-live-tour\n\nNo 
- start time published — check the link.
-LOCATION:Online
-URL:https://app.sequel.io/hex/4-oh-live-tour
-CATEGORIES:Hex
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:22a2ee7426eedcbc3c60@risogroup.co
-DTSTAMP:20261215T061543Z
-DTSTART:20261215T170000Z
-DTEND:20261215T180000Z
-SUMMARY:Metabase: Beyond dashboards: build internal tools with data apps
-DESCRIPTION:Metabase — Online. See how to build internal tools with data 
- apps: AI-built\, on the data and permissions you already have in Metabase.
-  https://www.metabase.com/events/beyond-dashboards-data-apps\n\nEnd time i
- s an assumed 1 hour.
-LOCATION:Online
-URL:https://www.metabase.com/events/beyond-dashboards-data-apps
-CATEGORIES:Metabase
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:2e240647b7e53116a945@risogroup.co
-DTSTAMP:20261215T061543Z
+DTSTAMP:20261216T061512Z
 DTSTART:20261216T150000Z
 DTEND:20261216T160000Z
 SUMMARY:Snowflake: Snowflake in Practice: Advanced Data Engineering
@@ -71,7 +28,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a13f76b9ec150e276543@risogroup.co
-DTSTAMP:20261215T061543Z
+DTSTAMP:20261216T061512Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:ClickHouse: ClickHouse Fundamentals: Getting Started with ClickHous
@@ -87,7 +44,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:acbc8d53ef49456a53d4@risogroup.co
-DTSTAMP:20261215T061543Z
+DTSTAMP:20261216T061512Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Hex: From Free Text to Action: Secure AI Triage with Snowflake Cort
@@ -107,7 +64,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a163dca3b3fe3d18fd30@risogroup.co
-DTSTAMP:20261215T061543Z
+DTSTAMP:20261216T061512Z
 DTSTART:20261217T180000Z
 DTEND:20261217T190000Z
 SUMMARY:MotherDuck: Building with DuckDB 2.0: Speed and Flexibility
@@ -124,7 +81,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:aed506b1d24c466130d1@risogroup.co
-DTSTAMP:20261215T061543Z
+DTSTAMP:20261216T061512Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:RudderStack: Inside the Agentic Shift in Martech and GTM | Live Dec
@@ -142,7 +99,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:54cac63f50f1e3fc6017@risogroup.co
-DTSTAMP:20261215T061543Z
+DTSTAMP:20261216T061512Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:ClickHouse: ClickHouse Fundamentals
@@ -156,8 +113,42 @@ CATEGORIES:ClickHouse
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:2f33cb7aa06b15cfea4b@risogroup.co
+DTSTAMP:20261216T061512Z
+DTSTART:20261222T170000Z
+DTEND:20261222T180000Z
+SUMMARY:Metabase: Tour of Metabase: Building dashboards with (or without) A
+ I
+DESCRIPTION:Metabase — Online. Get a complete end-to-end tour of Metabase
+  from connecting your first database to building dashboards\, documents\, 
+ and sharing with your organization—including AI-assisted exploration and
+  the MCP server in your workflow. https://www.metabase.com/events/building
+ -dashboards-ai\n\nEnd time is an assumed 1 hour.
+LOCATION:Online
+URL:https://www.metabase.com/events/building-dashboards-ai
+CATEGORIES:Metabase
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ced0b8541c706d411ef3@risogroup.co
+DTSTAMP:20261216T061512Z
+DTSTART:20270105T170000Z
+DTEND:20270105T180000Z
+SUMMARY:Metabase: Tour of Metabase: Building dashboards with (or without) A
+ I
+DESCRIPTION:Metabase — Online. Get a complete end-to-end tour of Metabase
+  from connecting your first database to building dashboards\, documents\, 
+ and sharing with your organization—including AI-assisted exploration and
+  the MCP server in your workflow. https://www.metabase.com/events/building
+ -dashboards-ai-2027-01-05\n\nEnd time is an assumed 1 hour.
+LOCATION:Online
+URL:https://www.metabase.com/events/building-dashboards-ai-2027-01-05
+CATEGORIES:Metabase
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:0a061736b5cd0d3548da@risogroup.co
-DTSTAMP:20261215T061543Z
+DTSTAMP:20261216T061512Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:ClickHouse: ClickHouse Fundamentals: Getting Started with ClickHous
@@ -173,7 +164,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:53932e5686e7b67b2a29@risogroup.co
-DTSTAMP:20261215T061543Z
+DTSTAMP:20261216T061512Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Hex: Evals in Hex
@@ -185,8 +176,27 @@ CATEGORIES:Hex
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:836ba6910d3961d30123@risogroup.co
+DTSTAMP:20261216T061512Z
+DTSTART:20270106T170000Z
+DTEND:20270106T180000Z
+SUMMARY:MotherDuck: Valid SQL\, Wrong Number: Build a Context Layer for AI 
+ Agents
+DESCRIPTION:MotherDuck — Online. Your agent writes SQL that runs fine and
+  still returns the wrong number. Learn when you need a semantic layer\, co
+ ntext layer or ontology\, then watch Mehdi Ouazza build a context layer li
+ ve on MotherDuck with Guides\, column comments and macros. https://motherd
+ uck.com/events/valid-sql-wrong-number-build-a-context-layer-for-ai-agents-
+ 2027/\n\nEnd time is an assumed 1 hour.
+LOCATION:Online
+URL:https://motherduck.com/events/valid-sql-wrong-number-build-a-context-la
+ yer-for-ai-agents-2027/
+CATEGORIES:MotherDuck
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:12ec3d1f3ff5f02b4b6c@risogroup.co
-DTSTAMP:20261215T061543Z
+DTSTAMP:20261216T061512Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Databricks: Data + AI World Tour Virtual EMEA
@@ -202,7 +212,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:45a1a6e84972ce0f360c@risogroup.co
-DTSTAMP:20261215T061543Z
+DTSTAMP:20261216T061512Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Databricks: Build Your Lakehouse: Analytics and AI
@@ -222,8 +232,25 @@ CATEGORIES:Databricks
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:7499d30eeea44e22e436@risogroup.co
+DTSTAMP:20261216T061512Z
+DTSTART:20270114T180000Z
+DTEND:20270114T190000Z
+SUMMARY:MotherDuck: Data Teams After Agents: Now What?
+DESCRIPTION:MotherDuck — Online. Agents can write the SQL\, build the pip
+ elines and make the charts. So what's left for data teams? Jordan Tigani (
+ CEO) and Alex Mohanian (DevRel) explore the shift from pipelines to contex
+ t and from charts to data apps\, plus the skills that matter now. https://
+ motherduck.com/events/data-teams-after-agents-now-what-2027/\n\nEnd time i
+ s an assumed 1 hour.
+LOCATION:Online
+URL:https://motherduck.com/events/data-teams-after-agents-now-what-2027/
+CATEGORIES:MotherDuck
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:5d804b49d210a10b5f00@risogroup.co
-DTSTAMP:20261215T061543Z
+DTSTAMP:20261216T061512Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Databricks: Data + AI World Tour Virtual AMER
@@ -241,7 +268,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:77529ccb3a40f9632c29@risogroup.co
-DTSTAMP:20261215T061543Z
+DTSTAMP:20261216T061512Z
 DTSTART:20270127T160000Z
 DTEND:20270127T170000Z
 SUMMARY:Snowflake: Financial Services Masterclass
@@ -256,7 +283,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c193bd178f818dd38e0a@risogroup.co
-DTSTAMP:20261215T061543Z
+DTSTAMP:20261216T061512Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:ClickHouse: Building and Improving Voice AI Agents with Langfuse
