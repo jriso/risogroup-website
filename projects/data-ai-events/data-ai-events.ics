@@ -12,79 +12,8 @@ X-WR-CALDESC:Webinars\, livestreams and meetups from the companies building
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:a13f76b9ec150e276543@risogroup.co
-DTSTAMP:20261217T061502Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:ClickHouse: ClickHouse Fundamentals: Getting Started with ClickHous
- e on AWS
-DESCRIPTION:ClickHouse — Online. https://clickhouse.com/company/events/20
- 2612-AMER-ClickHouse-Fundamentals-Getting-Started-on-AWS\n\nNo start time 
- published — check the link.
-LOCATION:Online
-URL:https://clickhouse.com/company/events/202612-AMER-ClickHouse-Fundamenta
- ls-Getting-Started-on-AWS
-CATEGORIES:ClickHouse
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:acbc8d53ef49456a53d4@risogroup.co
-DTSTAMP:20261217T061502Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Hex: From Free Text to Action: Secure AI Triage with Snowflake Cort
- ex AI and Hex
-DESCRIPTION:Hex — Online. https://www.snowflake.com/en/webinars/customer-
- webinar/from-free-text-to-action-secure-ai-triage-with-snowflake-cortex-ai
- -and-hex-2026-12-17/?utm_source=hex&utm_medium=partner&utm_campaign=free-t
- ext-to-action-hex-partner-led\n\nNo start time published — check the lin
- k.
-LOCATION:Online
-URL:https://www.snowflake.com/en/webinars/customer-webinar/from-free-text-t
- o-action-secure-ai-triage-with-snowflake-cortex-ai-and-hex-2026-12-17/?utm
- _source=hex&utm_medium=partner&utm_campaign=free-text-to-action-hex-partne
- r-led
-CATEGORIES:Hex
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:a163dca3b3fe3d18fd30@risogroup.co
-DTSTAMP:20261217T061502Z
-DTSTART:20261217T180000Z
-DTEND:20261217T190000Z
-SUMMARY:MotherDuck: Building with DuckDB 2.0: Speed and Flexibility
-DESCRIPTION:MotherDuck — Online. DuckDB 2.0 is the biggest DuckDB launch 
- yet. Where 1.0 was about stability\, 2.0 pushes performance and capability
- . See what changed\, look at real performance data\, and learn what you ca
- n build now that 2.0 is here. https://motherduck.com/events/building-with-
- duckdb-20-speed-and-flexibility-2026/\n\nEnd time is an assumed 1 hour.
-LOCATION:Online
-URL:https://motherduck.com/events/building-with-duckdb-20-speed-and-flexibi
- lity-2026/
-CATEGORIES:MotherDuck
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:aed506b1d24c466130d1@risogroup.co
-DTSTAMP:20261217T061502Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:RudderStack: Inside the Agentic Shift in Martech and GTM | Live Dec
-  17
-DESCRIPTION:RudderStack — Online. Scott Brinker\, Mike Rizzo\, and Venkat
-  Nagaswamy on what changed in 2026\, what's next\, and what it means for m
- arketing ops and CMOs. Live Dec 17. https://www.rudderstack.com/webinars/i
- nside-the-agentic-shift-in-martech-and-gtm/\n\nNo start time published —
-  check the link.
-LOCATION:Online
-URL:https://www.rudderstack.com/webinars/inside-the-agentic-shift-in-martec
- h-and-gtm/
-CATEGORIES:RudderStack
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:54cac63f50f1e3fc6017@risogroup.co
-DTSTAMP:20261217T061502Z
+DTSTAMP:20261218T061449Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:ClickHouse: ClickHouse Fundamentals
@@ -99,7 +28,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2f33cb7aa06b15cfea4b@risogroup.co
-DTSTAMP:20261217T061502Z
+DTSTAMP:20261218T061449Z
 DTSTART:20261222T170000Z
 DTEND:20261222T180000Z
 SUMMARY:Metabase: Tour of Metabase: Building dashboards with (or without) A
@@ -116,7 +45,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ced0b8541c706d411ef3@risogroup.co
-DTSTAMP:20261217T061502Z
+DTSTAMP:20261218T061449Z
 DTSTART:20270105T170000Z
 DTEND:20270105T180000Z
 SUMMARY:Metabase: Tour of Metabase: Building dashboards with (or without) A
@@ -133,7 +62,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0a061736b5cd0d3548da@risogroup.co
-DTSTAMP:20261217T061502Z
+DTSTAMP:20261218T061449Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:ClickHouse: ClickHouse Fundamentals: Getting Started with ClickHous
@@ -149,7 +78,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:53932e5686e7b67b2a29@risogroup.co
-DTSTAMP:20261217T061502Z
+DTSTAMP:20261218T061449Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Hex: Evals in Hex
@@ -162,7 +91,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:836ba6910d3961d30123@risogroup.co
-DTSTAMP:20261217T061502Z
+DTSTAMP:20261218T061449Z
 DTSTART:20270106T170000Z
 DTEND:20270106T180000Z
 SUMMARY:MotherDuck: Valid SQL\, Wrong Number: Build a Context Layer for AI 
@@ -181,7 +110,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2222b3ac67d05d8fd7f9@risogroup.co
-DTSTAMP:20261217T061502Z
+DTSTAMP:20261218T061449Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:ClickHouse: ClickHouse Fundamentals
@@ -195,7 +124,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:12ec3d1f3ff5f02b4b6c@risogroup.co
-DTSTAMP:20261217T061502Z
+DTSTAMP:20261218T061449Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Databricks: Data + AI World Tour Virtual EMEA
@@ -211,7 +140,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:45a1a6e84972ce0f360c@risogroup.co
-DTSTAMP:20261217T061502Z
+DTSTAMP:20261218T061449Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Databricks: Build Your Lakehouse: Analytics and AI
@@ -232,7 +161,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7499d30eeea44e22e436@risogroup.co
-DTSTAMP:20261217T061502Z
+DTSTAMP:20261218T061449Z
 DTSTART:20270114T180000Z
 DTEND:20270114T190000Z
 SUMMARY:MotherDuck: Data Teams After Agents: Now What?
@@ -249,7 +178,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:be7241f901f5bcb404a9@risogroup.co
-DTSTAMP:20261217T061502Z
+DTSTAMP:20261218T061449Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:ClickHouse: ClickHouse Observability Fundamentals
@@ -264,7 +193,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e883f3b620ec0e015f30@risogroup.co
-DTSTAMP:20261217T061502Z
+DTSTAMP:20261218T061449Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:ClickHouse: Run Complex JOINs on ClickHouse: Fast\, Reliable\, and 
@@ -278,7 +207,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5d804b49d210a10b5f00@risogroup.co
-DTSTAMP:20261217T061502Z
+DTSTAMP:20261218T061449Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Databricks: Data + AI World Tour Virtual AMER
@@ -296,7 +225,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:343daaead7ee7b99b309@risogroup.co
-DTSTAMP:20261217T061502Z
+DTSTAMP:20261218T061449Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:ClickHouse: AI Engineering Fundamentals
@@ -311,7 +240,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:77529ccb3a40f9632c29@risogroup.co
-DTSTAMP:20261217T061502Z
+DTSTAMP:20261218T061449Z
 DTSTART:20270127T160000Z
 DTEND:20270127T170000Z
 SUMMARY:Snowflake: Financial Services Masterclass
@@ -326,7 +255,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c193bd178f818dd38e0a@risogroup.co
-DTSTAMP:20261217T061502Z
+DTSTAMP:20261218T061449Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:ClickHouse: Building and Improving Voice AI Agents with Langfuse
