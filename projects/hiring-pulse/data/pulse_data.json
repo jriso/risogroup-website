@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T21:11:22.725211",
+  "generated_at": "2026-12-19T12:33:25.785827",
   "baseline_date": "2026-01-08",
   "flow_baseline_date": "2026-01-14",
-  "n_scrapes": 101,
+  "n_scrapes": 102,
   "all_dates": [
     "2025-12-10",
     "2025-12-17",
@@ -104,7 +104,8 @@
     "2026-12-05",
     "2026-12-09",
     "2026-12-12",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-19"
   ],
   "stock_dates": [
     "2026-01-08",
@@ -202,7 +203,8 @@
     "2026-12-05",
     "2026-12-09",
     "2026-12-12",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-19"
   ],
   "share_timeseries": [
     {
@@ -5456,6 +5458,58 @@
         "count": 9834,
         "share": 37.26
       }
+    },
+    {
+      "date": "2026-12-19",
+      "total_jobs": 26152,
+      "data_ai": {
+        "count": 1048,
+        "share": 4.01
+      },
+      "data": {
+        "count": 499,
+        "share": 1.91
+      },
+      "ai": {
+        "count": 549,
+        "share": 2.1
+      },
+      "swe": {
+        "count": 4777,
+        "share": 18.27
+      },
+      "pm": {
+        "count": 1394,
+        "share": 5.33
+      },
+      "design": {
+        "count": 462,
+        "share": 1.77
+      },
+      "cs": {
+        "count": 795,
+        "share": 3.04
+      },
+      "sales": {
+        "count": 3971,
+        "share": 15.18
+      },
+      "marketing": {
+        "count": 958,
+        "share": 3.66
+      },
+      "ga": {
+        "count": 2039,
+        "share": 7.8
+      },
+      "operations": {
+        "count": 915,
+        "share": 3.5
+      },
+      "other": {
+        "count": 9793,
+        "share": 37.45
+      }
     }
   ],
   "stock": {
@@ -8147,6 +8201,34 @@
           "ci_upper": 3311.5
         },
         "n_companies": 689
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": {
+          "value": 33.92857142857143,
+          "delta": -3.202328966521108,
+          "ci_lower": -5.676855895196503,
+          "ci_upper": -0.8733624454148483
+        },
+        "volume": {
+          "value": 1048,
+          "delta": -14.0,
+          "ci_lower": -90.1,
+          "ci_upper": 78.20000000000005
+        },
+        "intensity": {
+          "value": 4.007341694707862,
+          "delta": -0.552761743553533,
+          "ci_lower": -0.9153253511093011,
+          "ci_upper": -0.1089413713955963
+        },
+        "total_jobs": {
+          "value": 26152,
+          "delta": 2150.5,
+          "ci_lower": 1311.3,
+          "ci_upper": 3084.3
+        },
+        "n_companies": 687
       }
     ],
     "data": [
@@ -10837,6 +10919,34 @@
           "ci_upper": 3311.5
         },
         "n_companies": 689
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": {
+          "value": 23.452380952380953,
+          "delta": -3.3478893740902436,
+          "ci_lower": -5.240174672489086,
+          "ci_upper": -1.16448326055313
+        },
+        "volume": {
+          "value": 499,
+          "delta": -64.0,
+          "ci_lower": -104.0,
+          "ci_upper": -22.0
+        },
+        "intensity": {
+          "value": 1.9080758641786477,
+          "delta": -0.5778451658395709,
+          "ci_lower": -0.8051064854979277,
+          "ci_upper": -0.36014851762537514
+        },
+        "total_jobs": {
+          "value": 26152,
+          "delta": 2150.5,
+          "ci_lower": 1311.3,
+          "ci_upper": 3084.3
+        },
+        "n_companies": 687
       }
     ],
     "ai": [
@@ -13527,6 +13637,34 @@
           "ci_upper": 3311.5
         },
         "n_companies": 689
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": {
+          "value": 22.5,
+          "delta": 1.4556040756914115,
+          "ci_lower": -0.7278020378457057,
+          "ci_upper": 3.7845705967976677
+        },
+        "volume": {
+          "value": 549,
+          "delta": 54.0,
+          "ci_lower": -7.099999999999994,
+          "ci_upper": 118.0
+        },
+        "intensity": {
+          "value": 2.099265830529214,
+          "delta": 0.044672095996335814,
+          "ci_lower": -0.24807233813378773,
+          "ci_upper": 0.3224514146577401
+        },
+        "total_jobs": {
+          "value": 26152,
+          "delta": 2150.5,
+          "ci_lower": 1311.3,
+          "ci_upper": 3084.3
+        },
+        "n_companies": 687
       }
     ],
     "swe": [
@@ -16217,6 +16355,34 @@
           "ci_upper": 3311.5
         },
         "n_companies": 689
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": {
+          "value": 66.07142857142857,
+          "delta": -1.1644832605531263,
+          "ci_lower": -3.493449781659379,
+          "ci_upper": 0.8733624454148554
+        },
+        "volume": {
+          "value": 4777,
+          "delta": 451.5,
+          "ci_lower": 194.9,
+          "ci_upper": 730.0
+        },
+        "intensity": {
+          "value": 18.26628938513307,
+          "delta": 0.0694237253986838,
+          "ci_lower": -0.9004148739732208,
+          "ci_upper": 0.9884672608041744
+        },
+        "total_jobs": {
+          "value": 26152,
+          "delta": 2150.5,
+          "ci_lower": 1311.3,
+          "ci_upper": 3084.3
+        },
+        "n_companies": 687
       }
     ],
     "pm": [
@@ -18907,6 +19073,34 @@
           "ci_upper": 3311.5
         },
         "n_companies": 689
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": {
+          "value": 39.64285714285714,
+          "delta": 2.037845705967978,
+          "ci_lower": -0.5822416302765632,
+          "ci_upper": 4.512372634643378
+        },
+        "volume": {
+          "value": 1394,
+          "delta": 109.0,
+          "ci_lower": 8.0,
+          "ci_upper": 215.0
+        },
+        "intensity": {
+          "value": 5.330376261853778,
+          "delta": -0.036289479371227173,
+          "ci_lower": -0.4490539945672394,
+          "ci_upper": 0.35327587001812566
+        },
+        "total_jobs": {
+          "value": 26152,
+          "delta": 2150.5,
+          "ci_lower": 1311.3,
+          "ci_upper": 3084.3
+        },
+        "n_companies": 687
       }
     ],
     "design": [
@@ -21597,6 +21791,34 @@
           "ci_upper": 3311.5
         },
         "n_companies": 689
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": {
+          "value": 25.71428571428571,
+          "delta": -3.9301310043668174,
+          "ci_lower": -6.550218340611352,
+          "ci_upper": -1.6011644832605505
+        },
+        "volume": {
+          "value": 462,
+          "delta": -55.0,
+          "ci_lower": -105.0,
+          "ci_upper": -8.0
+        },
+        "intensity": {
+          "value": 1.7665952890792294,
+          "delta": -0.5261130671213616,
+          "ci_lower": -0.7537571401021931,
+          "ci_upper": -0.3081577092334704
+        },
+        "total_jobs": {
+          "value": 26152,
+          "delta": 2150.5,
+          "ci_lower": 1311.3,
+          "ci_upper": 3084.3
+        },
+        "n_companies": 687
       }
     ],
     "cs": [
@@ -24287,6 +24509,34 @@
           "ci_upper": 3311.5
         },
         "n_companies": 689
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": {
+          "value": 32.857142857142854,
+          "delta": -3.202328966521108,
+          "ci_lower": -5.822416302765646,
+          "ci_upper": -0.8733624454148483
+        },
+        "volume": {
+          "value": 795,
+          "delta": -73.5,
+          "ci_lower": -198.0,
+          "ci_upper": 27.100000000000023
+        },
+        "intensity": {
+          "value": 3.0399204649739984,
+          "delta": -0.7915351474787118,
+          "ci_lower": -1.41539169836046,
+          "ci_upper": -0.2647986879267515
+        },
+        "total_jobs": {
+          "value": 26152,
+          "delta": 2150.5,
+          "ci_lower": 1311.3,
+          "ci_upper": 3084.3
+        },
+        "n_companies": 687
       }
     ],
     "sales": [
@@ -26977,6 +27227,34 @@
           "ci_upper": 3311.5
         },
         "n_companies": 689
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": {
+          "value": 63.69047619047619,
+          "delta": 1.601164483260547,
+          "ci_lower": -0.7423580786026241,
+          "ci_upper": 3.7845705967976784
+        },
+        "volume": {
+          "value": 3971,
+          "delta": 394.5,
+          "ci_lower": 194.0,
+          "ci_upper": 591.0
+        },
+        "intensity": {
+          "value": 15.184307127561947,
+          "delta": 0.09167152677465307,
+          "ci_lower": -0.8806893178569076,
+          "ci_upper": 1.0085293224246499
+        },
+        "total_jobs": {
+          "value": 26152,
+          "delta": 2150.5,
+          "ci_lower": 1311.3,
+          "ci_upper": 3084.3
+        },
+        "n_companies": 687
       }
     ],
     "marketing": [
@@ -29667,6 +29945,34 @@
           "ci_upper": 3311.5
         },
         "n_companies": 689
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": {
+          "value": 42.857142857142854,
+          "delta": 4.512372634643377,
+          "ci_lower": 1.601164483260554,
+          "ci_upper": 7.132459970887922
+        },
+        "volume": {
+          "value": 958,
+          "delta": 104.0,
+          "ci_lower": 34.900000000000006,
+          "ci_upper": 175.0
+        },
+        "intensity": {
+          "value": 3.663199755276843,
+          "delta": 0.1423671887507083,
+          "ci_lower": -0.21243673049497314,
+          "ci_upper": 0.4766186639082562
+        },
+        "total_jobs": {
+          "value": 26152,
+          "delta": 2150.5,
+          "ci_lower": 1311.3,
+          "ci_upper": 3084.3
+        },
+        "n_companies": 687
       }
     ],
     "ga": [
@@ -32357,6 +32663,34 @@
           "ci_upper": 3311.5
         },
         "n_companies": 689
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": {
+          "value": 49.642857142857146,
+          "delta": 3.493449781659386,
+          "ci_lower": 0.8733624454148483,
+          "ci_upper": 5.967976710334781
+        },
+        "volume": {
+          "value": 2039,
+          "delta": 297.0,
+          "ci_lower": 180.9,
+          "ci_upper": 433.1
+        },
+        "intensity": {
+          "value": 7.7967268277760775,
+          "delta": 0.6711786687144765,
+          "ci_lower": 0.19071174500895102,
+          "ci_upper": 1.1556789998000812
+        },
+        "total_jobs": {
+          "value": 26152,
+          "delta": 2150.5,
+          "ci_lower": 1311.3,
+          "ci_upper": 3084.3
+        },
+        "n_companies": 687
       }
     ],
     "operations": [
@@ -35047,6 +35381,34 @@
           "ci_upper": 3311.5
         },
         "n_companies": 689
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": {
+          "value": 25.71428571428571,
+          "delta": 0.14556040756914257,
+          "ci_lower": -2.1979621542940335,
+          "ci_upper": 2.4745269286754024
+        },
+        "volume": {
+          "value": 915,
+          "delta": 42.0,
+          "ci_lower": 0.0,
+          "ci_upper": 85.0
+        },
+        "intensity": {
+          "value": 3.4987763842153567,
+          "delta": -0.02493391038588677,
+          "ci_lower": -0.22331240763871052,
+          "ci_upper": 0.18070933687511728
+        },
+        "total_jobs": {
+          "value": 26152,
+          "delta": 2150.5,
+          "ci_lower": 1311.3,
+          "ci_upper": 3084.3
+        },
+        "n_companies": 687
       }
     ],
     "other": [
@@ -37737,6 +38099,34 @@
           "ci_upper": 3311.5
         },
         "n_companies": 689
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": {
+          "value": 82.5,
+          "delta": 2.4745269286754024,
+          "ci_lower": 0.2765647743813596,
+          "ci_upper": 4.65793304221252
+        },
+        "volume": {
+          "value": 9793,
+          "delta": 906.0,
+          "ci_lower": 526.9,
+          "ci_upper": 1325.4
+        },
+        "intensity": {
+          "value": 37.44646680942184,
+          "delta": 1.0465534910278755,
+          "ci_lower": -0.3455750202395862,
+          "ci_upper": 2.2957787609520666
+        },
+        "total_jobs": {
+          "value": 26152,
+          "delta": 2150.5,
+          "ci_lower": 1311.3,
+          "ci_upper": 3084.3
+        },
+        "n_companies": 687
       }
     ]
   },
@@ -38786,6 +39176,17 @@
         "role_new": 32,
         "days": 4,
         "n_companies": 843
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": 3.098927294398093,
+        "breadth_per_day": 0.7482993197278912,
+        "volume": 11.0,
+        "intensity": 2.7004909983633385,
+        "total_new": 1222,
+        "role_new": 33,
+        "days": 3,
+        "n_companies": 839
       }
     ],
     "data": [
@@ -39833,6 +40234,17 @@
         "role_new": 17,
         "days": 4,
         "n_companies": 843
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": 2.026221692491061,
+        "breadth_per_day": 0.4761904761904762,
+        "volume": 7.0,
+        "intensity": 1.718494271685761,
+        "total_new": 1222,
+        "role_new": 21,
+        "days": 3,
+        "n_companies": 839
       }
     ],
     "ai": [
@@ -40880,6 +41292,17 @@
         "role_new": 15,
         "days": 4,
         "n_companies": 843
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": 1.3110846245530394,
+        "breadth_per_day": 0.3741496598639456,
+        "volume": 4.0,
+        "intensity": 0.9819967266775778,
+        "total_new": 1222,
+        "role_new": 12,
+        "days": 3,
+        "n_companies": 839
       }
     ],
     "swe": [
@@ -41927,6 +42350,17 @@
         "role_new": 114,
         "days": 4,
         "n_companies": 843
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": 9.058402860548272,
+        "breadth_per_day": 1.989795918367347,
+        "volume": 45.0,
+        "intensity": 11.04746317512275,
+        "total_new": 1222,
+        "role_new": 135,
+        "days": 3,
+        "n_companies": 839
       }
     ],
     "pm": [
@@ -42974,6 +43408,17 @@
         "role_new": 52,
         "days": 4,
         "n_companies": 843
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": 5.721096543504172,
+        "breadth_per_day": 1.139455782312925,
+        "volume": 25.666666666666668,
+        "intensity": 6.30114566284779,
+        "total_new": 1222,
+        "role_new": 77,
+        "days": 3,
+        "n_companies": 839
       }
     ],
     "design": [
@@ -44021,6 +44466,17 @@
         "role_new": 7,
         "days": 4,
         "n_companies": 843
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": 1.5494636471990464,
+        "breadth_per_day": 0.32312925170068024,
+        "volume": 6.0,
+        "intensity": 1.4729950900163666,
+        "total_new": 1222,
+        "role_new": 18,
+        "days": 3,
+        "n_companies": 839
       }
     ],
     "cs": [
@@ -45068,6 +45524,17 @@
         "role_new": 38,
         "days": 4,
         "n_companies": 843
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": 3.3373063170441,
+        "breadth_per_day": 0.8163265306122449,
+        "volume": 12.333333333333334,
+        "intensity": 3.027823240589198,
+        "total_new": 1222,
+        "role_new": 37,
+        "days": 3,
+        "n_companies": 839
       }
     ],
     "sales": [
@@ -46115,6 +46582,17 @@
         "role_new": 178,
         "days": 4,
         "n_companies": 843
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": 10.96543504171633,
+        "breadth_per_day": 2.27891156462585,
+        "volume": 70.0,
+        "intensity": 17.18494271685761,
+        "total_new": 1222,
+        "role_new": 210,
+        "days": 3,
+        "n_companies": 839
       }
     ],
     "marketing": [
@@ -47162,6 +47640,17 @@
         "role_new": 37,
         "days": 4,
         "n_companies": 843
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": 5.244338498212158,
+        "breadth_per_day": 1.1564625850340136,
+        "volume": 19.0,
+        "intensity": 4.6644844517184945,
+        "total_new": 1222,
+        "role_new": 57,
+        "days": 3,
+        "n_companies": 839
       }
     ],
     "ga": [
@@ -48209,6 +48698,17 @@
         "role_new": 83,
         "days": 4,
         "n_companies": 843
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": 8.34326579261025,
+        "breadth_per_day": 1.8197278911564625,
+        "volume": 36.0,
+        "intensity": 8.8379705400982,
+        "total_new": 1222,
+        "role_new": 108,
+        "days": 3,
+        "n_companies": 839
       }
     ],
     "operations": [
@@ -49256,6 +49756,17 @@
         "role_new": 15,
         "days": 4,
         "n_companies": 843
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": 3.4564958283671037,
+        "breadth_per_day": 0.5782312925170068,
+        "volume": 16.333333333333332,
+        "intensity": 4.009819967266775,
+        "total_new": 1222,
+        "role_new": 49,
+        "days": 3,
+        "n_companies": 839
       }
     ],
     "other": [
@@ -50303,15 +50814,26 @@
         "role_new": 308,
         "days": 4,
         "n_companies": 843
+      },
+      {
+        "date": "2026-12-19",
+        "breadth": 22.884386174016687,
+        "breadth_per_day": 4.217687074829932,
+        "volume": 166.0,
+        "intensity": 40.752864157119475,
+        "total_new": 1222,
+        "role_new": 498,
+        "days": 3,
+        "n_companies": 839
       }
     ]
   },
   "source": {
     "timeseries_file": "timeseries_jobs.csv",
-    "timeseries_sha256": "91d0856da1dae600d378f72604f13c1ffd533688900c2110c03ce5a3dd03c947",
-    "timeseries_max_date": "2026-12-16",
+    "timeseries_sha256": "0806a64735cf05da0af903d190c49e0e963518dd7dd2ccaebf8edaa2400537f9",
+    "timeseries_max_date": "2026-12-19",
     "manifest_combined": "d779b5efa72df387",
-    "manifest_built_at": "2026-12-17T01:45:14+00:00",
-    "manifest_git_commit": ""
+    "manifest_built_at": "2026-12-19T16:03:32+00:00",
+    "manifest_git_commit": "5a4df76e6"
   }
 }
